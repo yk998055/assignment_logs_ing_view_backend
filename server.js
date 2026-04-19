@@ -14,6 +14,6 @@ mongoose.connect("mongodb://localhost:27017/logsDB")
   .then(() => console.log("MongoDB connected"))
   .catch(err => console.log(err));
 
-app.listen(3009, () => {
+app.listen(3000, () => {
   console.log("Server running on port 3000");
 });
